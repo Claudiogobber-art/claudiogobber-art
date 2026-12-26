@@ -1,17 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://claudiogobber.art/</loc>
-    <priority>1.00</priority>
-  </url>
-  <url>
-    <loc>https://claudiogobber.art/projects</loc>
-  </url>
-  <url>
-    <loc>https://claudiogobber.art/contact</loc>
-  </url>
-  <url>
-    <loc>https://claudiogobber.art/about</loc>
-  </url>
-  <!-- Aggiungi altre pagine reali -->
+<url><loc>https://claudiogobber.art/</loc></url>
+<url><loc>https://claudiogobber.art/sculpture/</loc></url>
+<url><loc>https://claudiogobber.art/painting/</loc></url>
+<url><loc>https://claudiogobber.art/photography/</loc></url>
+<url><loc>https://claudiogobber.art/computational-art/</loc></url>
+<url><loc>https://claudiogobber.art/books/</loc></url>
+<url><loc>https://claudiogobber.art/exhibitions/</loc></url>
+<url><loc>https://claudiogobber.art/a-state-of-play/</loc></url>
+<url><loc>https://claudiogobber.art/about/</loc></url>
+<url><loc>https://claudiogobber.art/projects/</loc></url>
 </urlset>
